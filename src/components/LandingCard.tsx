@@ -41,7 +41,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
   const percentage = (raised / totalTarget) * 100;
 
   useEffect(() => {
-    fetch("https://give.collective.my/api/stats/future")
+    fetch("https://collective-giving-platform-git-main-collective-platform.vercel.app/api/stats/future")
       .then((res) => res.json())
       .then((data) =>
         setStats({
